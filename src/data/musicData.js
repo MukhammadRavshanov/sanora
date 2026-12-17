@@ -12,7 +12,7 @@ export const GENRES = [
 export const COMPOSERS = [
   {
     id: 'chopin',
-    name: 'Фредерик Шопен',
+    name: ' Шопен',
     originalName: 'Frédéric Chopin',
     era: 'Романтизм',
     years: '1810 – 1849',
